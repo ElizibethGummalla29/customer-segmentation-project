@@ -1,0 +1,21 @@
+CustomerID,Gender,Age,Annual Income (k$),Spending Score (1-100),Cluster,Segment
+1,Male,19,15,39,3,Average Customers
+2,Female,21,15,81,2,Target Customers
+3,Female,20,16,6,1,Budget Customers
+4,Female,23,16,77,2,Target Customers
+5,Female,31,17,40,3,Average Customers
+6,Male,22,17,76,2,Target Customers
+7,Male,35,18,6,1,Budget Customers
+8,Female,23,18,94,0,Premium Customers
+9,Male,64,19,3,1,Budget Customers
+10,Female,30,19,72,2,Target Customers
+11,Male,67,19,14,1,Budget Customers
+12,Female,35,19,99,0,Premium Customers
+13,Female,58,20,15,1,Budget Customers
+14,Female,24,20,77,2,Target Customers
+15,Male,37,20,13,1,Budget Customers
+16,Male,22,20,79,2,Target Customers
+17,Female,35,21,35,3,Average Customers
+18,Male,20,21,66,2,Target Customers
+19,Male,52,23,29,3,Average Customers
+20,Female,35,23,98,0,Premium Customers
